@@ -1,6 +1,6 @@
 # SDK quickstart
 
-Install the published SDK:
+The SDK has not been published to npm yet. After its first successful release, install it with:
 
 ```sh
 npm install @conf-drive/sdk
